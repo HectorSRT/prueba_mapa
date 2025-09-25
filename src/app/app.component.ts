@@ -1,12 +1,10 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { MapaComponent } from './mapa/mapa.component'; // <— importa el componente
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  standalone: true,
+  imports: [MapaComponent], // <— y agrégalo aquí
+  template: `<app-mapa></app-mapa>`,
 })
-export class AppComponent {
-  title = 'prueba-mapa';
-}
+export class AppComponent {}
